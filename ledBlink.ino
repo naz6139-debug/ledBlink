@@ -1,11 +1,13 @@
 int ledPin = 13;
 int ledPin2 = 17;
+int brightPot = A0;
 
 
 void setup() {
   // put your setup code here, to run once:
   pinMode(ledPin, OUTPUT);
   pinMode(ledPin2, OUTPUT);
+  pinMode(brightPot, INPUT);
 }
 
 void loop() {
